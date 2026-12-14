@@ -1,0 +1,28 @@
+{
+  "peacock.color": "#CFEFAE",
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#E8F7D9",
+    "activityBar.background": "#E8F7D9",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#8a86f9",
+    "activityBarBadge.foreground": "#15202b",
+    "commandCenter.border": "#15202b99",
+    "commandCenter.background": "#E8F7D9",
+    "commandCenter.foreground": "#15202b",
+    "commandCenter.activeBackground": "#F5FCEE",
+    "commandCenter.activeForeground": "#15202b",
+    "commandCenter.inactiveForeground": "#15202b99",
+    "sash.hoverBorder": "#E8F7D9",
+    "statusBar.background": "#CFEFAE",
+    "statusBar.foreground": "#15202b",
+    "statusBarItem.hoverBackground": "#84E91B",
+    "statusBarItem.remoteBackground": "#CFEFAE",
+    "statusBarItem.remoteForeground": "#15202b",
+    "titleBar.activeBackground": "#CFEFAE",
+    "titleBar.activeForeground": "#15202b",
+    "titleBar.inactiveBackground": "#CFEFAE99",
+    "titleBar.inactiveForeground": "#15202b99"
+  },
+  "window.title": "🫑 ${rootName} — ${activeEditorShort}"
+}
